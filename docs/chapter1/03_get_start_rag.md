@@ -30,7 +30,7 @@ cd code/C1
 打开终端，确保虚拟环境已激活，然后执行以下命令：
 
 ```bash
-python 01_langchain_example.py
+python 01_langchain_example2.py
 ```
 
 > 若出现nltk相关报错，尝试运行代码路径下[fix_nltk.py](https://github.com/datawhalechina/all-in-rag/blob/main/code/C1/fix_nltk.py)

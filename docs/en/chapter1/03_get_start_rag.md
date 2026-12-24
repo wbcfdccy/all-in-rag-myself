@@ -30,7 +30,7 @@ After completing all the above settings, you can run the RAG example.
 Open the terminal, ensure the virtual environment is activated, then execute the following command:
 
 ```bash
-python 01_langchain_example.py
+python 01_langchain_example2.py
 ```
 
 > If you encounter nltk-related errors, try running [fix_nltk.py](https://github.com/datawhalechina/all-in-rag/blob/main/code/C1/fix_nltk.py) in the code path.
